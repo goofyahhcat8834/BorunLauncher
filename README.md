@@ -1,4 +1,4 @@
-![BorunLauncher](https://github.com/goofyahhcat8834/BorunLauncher/raw/master/README/launcherlogo.png)
+![BorunLauncher](https://github.com/goofyahhcat8834/BorunLauncher/blob/d792f2f34fe28727dd84c15bfed246634721d0c6/README/launcherlogo.png)
 Простой лаунчер для запуска Minecraft 1.12.2 написанный с помощью [Construct Classic](https://sourceforge.net/projects/construct/)
 
 ## Дисклеймер
